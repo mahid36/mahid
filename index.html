@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jihad Al Mahid — Junior Product Engineer | Laravel Developer</title>
+  <meta name="description" content="Portfolio of Jihad Al Mahid, Junior Product Engineer at 3S Softech Ltd. and Laravel Developer from Dhaka, Bangladesh." />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <div class="scroll-progress" id="scrollProgress"></div>
+  <a class="skip-link" href="#about">Skip to content</a>
+  <div class="side-rail left" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+  <div class="side-rail right" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+  <canvas id="heroCanvas" aria-hidden="true"></canvas>
+
+  <!-- ===== NAVBAR ===== -->
+  <header class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#hero" class="nav-logo">Mahid<span class="accent">.</span></a>
+      <nav class="nav-links" id="navLinks">
+        <a href="#about" class="nav-link">About</a>
+        <a href="#experience" class="nav-link">Experience</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+      <div class="nav-actions">
+        <div class="nav-socials">
+          <a href="https://github.com/mahid36" target="_blank" rel="noopener" class="nav-social-link" aria-label="GitHub"><svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/></svg></a>
+          <a href="https://www.linkedin.com/in/al-mahid" target="_blank" rel="noopener" class="nav-social-link" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg></a>
+        </div>
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+          <span class="theme-icon sun">☀</span>
+          <span class="theme-icon moon">☽</span>
+        </button>
+        <a href="#contact" class="btn-lets-talk">
+          <span class="lets-talk-dot"></span>
+          Let's Talk
+        </a>
+        <button class="hamburger" id="hamburger" aria-label="Menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+    <div class="nav-mobile" id="navMobile">
+      <a href="#about" class="nav-link">About</a>
+      <a href="#experience" class="nav-link">Experience</a>
+        <a href="#skills" class="nav-link">Skills</a>
+      <a href="#projects" class="nav-link">Projects</a>
+      <a href="#contact" class="nav-link">Contact</a>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ===== HERO ===== -->
+    <section class="hero" id="hero">
+      <div class="hero-bg-grid"></div>
+      <div class="hero-orb orb-1"></div>
+      <div class="hero-orb orb-2"></div>
+      <div class="hero-content">
+        <div class="hero-left">
+          <div class="hero-badge reveal">A Passionate Developer From Bangladesh</div>
+          <p class="hero-greeting reveal delay-1">Hi I'm</p>
+          <h1 class="hero-name reveal delay-2">Jihad Al Mahid</h1>
+          <p class="hero-title reveal delay-3">Junior Product Engineer | Laravel Developer</p>
+          <p class="hero-bio reveal delay-4">
+            "Building practical software solutions while exploring backend development, modern technologies, and software product engineering."
+          </p>
+          <div class="hero-cta reveal delay-5">
+            <a href="#projects" class="btn btn-primary">View My Projects</a>
+            <a href="#contact" class="btn btn-ghost">Contact Me</a>
+            <a href="assets/Jihad_Al_Mahid_Resume.pdf" class="btn btn-ghost" download="Jihad_Al_Mahid_Resume.pdf">Download Resume</a>
+          </div>
+          <div class="hero-scroll reveal delay-5">
+            <span>Scroll</span>
+            <div class="scroll-line"></div>
+          </div>
+        </div>
+
+        <!-- PROFILE PHOTO -->
+        <div class="hero-photo-wrap reveal delay-3">
+          <div class="hero-photo-ring"></div>
+          <div class="hero-photo-ring ring-2"></div>
+          <div class="hero-photo">
+            <!-- Replace src with your actual photo URL or file path -->
+            <img
+              src="uploads/mahid.png"
+              alt="Jihad Al Mahid"
+              id="profileImg"
+            />
+            <!-- Upload-photo overlay -->
+            
+            <input type="file" id="photoUpload" accept="image/*" hidden />
+          </div>
+          <div class="hero-photo-badge">
+            <span>Laravel</span>
+            <span class="dot">·</span>
+            <span>PHP</span>
+            <span class="dot">·</span>
+            <span>MySQL</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== ABOUT ===== -->
+    <section class="section about" id="about">
+      <div class="container">
+        <h2 class="about-heading reveal">&lt; About Me /&gt;</h2>
+
+        <div class="about-grid">
+          <!-- Animated Code Orb -->
+          <div class="about-orb-wrap reveal">
+            <div class="orb-ring orb-ring-1">
+              <span class="orb-symbol" style="--angle:0deg">&#60;/&#62;</span>
+              <span class="orb-symbol" style="--angle:90deg">{ }</span>
+              <span class="orb-symbol" style="--angle:180deg">[ ]</span>
+              <span class="orb-symbol" style="--angle:270deg">( )</span>
+            </div>
+            <div class="orb-ring orb-ring-2"></div>
+            <div class="orb-ring orb-ring-3"></div>
+            <div class="orb-core">
+              <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" width="38" height="38">
+                <path d="M14 18L6 24l8 6M34 18l8 6-8 6M28 12l-8 24" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </div>
+            <span class="orb-dot" style="--d:0deg"></span>
+            <span class="orb-dot" style="--d:72deg"></span>
+            <span class="orb-dot" style="--d:144deg"></span>
+            <span class="orb-dot" style="--d:216deg"></span>
+            <span class="orb-dot" style="--d:288deg"></span>
+          </div>
+
+          <!-- Personal Info -->
+          <div class="about-info reveal delay-2">
+            <h3 class="about-info-title">Personal Info</h3>
+            <p class="about-info-bio">
+              Hello! I'm <strong>Jihad Al Mahid</strong>, a passionate
+              <strong class="accent-text">Laravel Backend Developer</strong> from Dhaka, Bangladesh.
+              My journey started with curiosity about how web applications work, leading me to learn
+              PHP, Laravel, MySQL, and backend architecture.
+            </p>
+            <p class="about-info-bio">
+              My goal is to grow as a full-stack developer and contribute to innovative digital solutions.
+              I'm actively seeking entry-level positions and internships where I can apply my skills.
+            </p>
+            <div class="about-meta-grid">
+              <div class="about-meta-item">
+                <span class="meta-label">Name:</span>
+                <span class="meta-value">Jihad Al Mahid</span>
+              </div>
+              <div class="about-meta-item">
+                <span class="meta-label">Phone:</span>
+                <span class="meta-value">+880 13079-68856</span>
+              </div>
+              <div class="about-meta-item">
+                <span class="meta-label">Address:</span>
+                <span class="meta-value">Dhaka, Bangladesh</span>
+              </div>
+              <div class="about-meta-item">
+                <span class="meta-label">Email:</span>
+                <span class="meta-value">jihad.al.mahid@gmail.com</span>
+              </div>
+              <div class="about-meta-item">
+                <span class="meta-label">Degree:</span>
+                <span class="meta-value">Diploma in Computer Science & Technology</span>
+              </div>
+              <div class="about-meta-item">
+                <span class="meta-label">Languages:</span>
+                <span class="meta-value">Bangla, English (Communicative)</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Education Timeline -->
+        <div class="edu-timeline reveal">
+          <h3 class="edu-timeline-title">Education</h3>
+          <div class="timeline">
+            <div class="timeline-item left">
+              <div class="timeline-content">
+                <span class="tl-degree accent-text">Diploma in Engineering</span>
+                <p>Completed <strong>Diploma in Engineering</strong> in
+                <strong class="accent-text">Computer Science &amp; Technology</strong>
+                at Rajshahi Polytechnic Institute. </p>
+              </div>
+              <div class="timeline-node">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="18" height="18"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+              </div>
+              <div class="timeline-year">2022 – 2026</div>
+            </div>
+            <div class="timeline-item right">
+              <div class="timeline-year">2021</div>
+              <div class="timeline-node">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="18" height="18"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+              </div>
+              <div class="timeline-content">
+                <span class="tl-degree accent-text">SSC — Science</span>
+                <p>Secondary School Certificate from Chatmohar Govt RCN &amp; BSN Pilot High School.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ===== EXPERIENCE ===== -->
+    <section class="section experience" id="experience">
+      <div class="container">
+        <h2 class="section-heading reveal">Where I work.</h2>
+        <article class="exp-card reveal">
+          <div class="exp-line"></div>
+          <div class="exp-head">
+            <div>
+              <h3>Junior Product Engineer</h3>
+              <p class="exp-company">3S Softech Ltd. · Dhaka, Bangladesh</p>
+            </div>
+            <span class="exp-date">Oct 2026 – Present</span>
+          </div>
+          <ul class="exp-list">
+            <li>POS software product support.</li>
+            <li>Product price and VAT configuration.</li>
+            <li>Software troubleshooting and product-related assistance.</li>
+            <li>Learning and supporting business software solutions.</li>
+          </ul>
+          <div class="exp-tags"><span>POS</span><span>ERP</span><span>SQL Server</span><span>Support</span></div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ===== SKILLS ===== -->
+    <section class="section skills" id="skills">
+      <div class="container">
+        
+        <h2 class="section-heading reveal">What I work with.</h2>
+        <div class="skills-orbit-wrap reveal">
+          <div class="skills-orbit" id="skillsOrbit">
+            <div class="orbit-core">&lt;/&gt;</div>
+            <div class="orbit-item" style="--i:0"><div class="orbit-icon"><img src="assets/skills/php-original.svg" alt="php" /></div></div>
+            <div class="orbit-item" style="--i:1"><div class="orbit-icon"><img src="assets/skills/laravel-original.svg" alt="laravel" /></div></div>
+            <div class="orbit-item" style="--i:2"><div class="orbit-icon"><img src="assets/skills/mysql-original.svg" alt="mysql" /></div></div>
+            <div class="orbit-item" style="--i:3"><div class="orbit-icon"><img src="assets/skills/javascript-original.svg" alt="javascript" /></div></div>
+            <div class="orbit-item" style="--i:4"><div class="orbit-icon"><img src="assets/skills/html5-original.svg" alt="html5" /></div></div>
+            <div class="orbit-item" style="--i:5"><div class="orbit-icon"><img src="assets/skills/css3-original.svg" alt="css3" /></div></div>
+            <div class="orbit-item" style="--i:6"><div class="orbit-icon"><img src="assets/skills/git-original.svg" alt="git" /></div></div>
+            <div class="orbit-item" style="--i:7"><div class="orbit-icon"><img src="assets/skills/github-original.svg" alt="github" /></div></div>
+          </div>
+        </div>
+        <div class="skill-cats">
+          <div class="skill-cat reveal delay-0">
+            <h3>Frontend</h3>
+            <ul>
+              <li class="skill-chip"><img src="assets/skills/html5-original.svg" alt="" loading="lazy" /><span>HTML</span></li>
+              <li class="skill-chip"><img src="assets/skills/css3-original.svg" alt="" loading="lazy" /><span>CSS</span></li>
+              <li class="skill-chip"><img src="assets/skills/javascript-original.svg" alt="" loading="lazy" /><span>JavaScript</span></li>
+              <li class="skill-chip"><img src="assets/skills/bootstrap-original.svg" alt="" loading="lazy" /><span>Bootstrap</span></li>
+            </ul>
+          </div>
+          <div class="skill-cat reveal delay-1">
+            <h3>Backend</h3>
+            <ul>
+              <li class="skill-chip"><img src="assets/skills/php-original.svg" alt="" loading="lazy" /><span>PHP</span></li>
+              <li class="skill-chip"><img src="assets/skills/laravel-original.svg" alt="" loading="lazy" /><span>Laravel</span></li>
+              <li class="skill-chip"><svg viewBox="0 0 24 24" fill="none" stroke="#e8a045" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5M14 4l-4 16"/></svg><span>REST API</span></li>
+            </ul>
+          </div>
+          <div class="skill-cat reveal delay-2">
+            <h3>Database</h3>
+            <ul>
+              <li class="skill-chip"><img src="assets/skills/mysql-original.svg" alt="" loading="lazy" /><span>MySQL</span></li>
+              <li class="skill-chip"><img src="assets/skills/microsoftsqlserver-original.svg" alt="" loading="lazy" /><span>SQL Server</span></li>
+            </ul>
+          </div>
+          <div class="skill-cat reveal delay-0">
+            <h3>Tools</h3>
+            <ul>
+              <li class="skill-chip"><img src="assets/skills/git-original.svg" alt="" loading="lazy" /><span>Git</span></li>
+              <li class="skill-chip"><img src="assets/skills/github-original.svg" alt="" loading="lazy" /><span>GitHub</span></li>
+              <li class="skill-chip"><img src="assets/skills/vscode-original.svg" alt="" loading="lazy" /><span>VS Code</span></li>
+            </ul>
+          </div>
+          <div class="skill-cat reveal delay-1">
+            <h3>Product &amp; Support</h3>
+            <ul>
+              <li class="skill-chip"><svg viewBox="0 0 24 24" fill="none" stroke="#e8a045" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 7h8M8 11h2M12 11h2M16 11h0M8 15h2M12 15h2M16 15h0"/></svg><span>POS Software</span></li>
+              <li class="skill-chip"><svg viewBox="0 0 24 24" fill="none" stroke="#e8a045" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="7" height="7" rx="1"/><rect x="14" y="4" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg><span>ERP Software</span></li>
+              <li class="skill-chip"><svg viewBox="0 0 24 24" fill="none" stroke="#e8a045" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a4 4 0 00-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 005.4-5.4l-2.5 2.5-2.4-.6-.6-2.4z"/></svg><span>Troubleshooting</span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== PROJECTS ===== -->
+    <section class="section projects" id="projects">
+      <div class="container">
+       
+        <h2 class="section-heading reveal">Things I've built.</h2>
+        <div class="projects-slider">
+          <button class="slider-btn prev" id="projPrev" aria-label="Previous project">&#8592;</button>
+          <button class="slider-btn next" id="projNext" aria-label="Next project">&#8594;</button>
+        <div class="projects-grid" id="projTrack" tabindex="0" aria-label="Projects slider">
+
+          <article class="project-card reveal">
+            <div class="project-tag">Laravel · MySQL · PHP</div>
+            <h3>Learning Management System(ongoing)</h3>
+            <p>
+              A Laravel-based LMS currently under development, focused on building a scalable platform for course creation, student enrollment, and structured learning management. Core features are being implemented with a clean MVC architecture and optimized database design.
+            </p>
+            <ul class="project-features">
+              <li>Role-based access (Admin / Teacher / Student)</li>
+              <li>Dynamic Course Management</li>
+              <li>Course Order Tracing ,Search features(planned)</li>
+              <li>Progress tracking &amp; quizzes(planned)</li>
+              <li>Responsive Blade UI</li>
+            </ul>
+            <div class="project-footer">
+              <a href="https://github.com/mahid36/LMS--learning-management-system" target="_blank" rel="noopener" class="btn btn-ghost btn-sm">
+                <svg class="icon-github" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/></svg>
+                View on GitHub
+              </a>
+            </div>
+          </article>
+          
+
+          <article class="project-card reveal delay-2">
+            <div class="project-tag">Laravel · MySQL · JavaScript</div>
+            <h3>E-Commerce Platform</h3>
+            <p>
+              A dynamic e-commerce web application with product management, shopping cart, order processing, and payment integration. Features a clean storefront and a comprehensive admin panel.
+            </p>
+            <ul class="project-features">
+              <li>Product catalog &amp; inventory management</li>
+              <li>Shopping cart &amp; checkout flow</li>
+              <li>Order tracking system</li>
+              <li>Admin Dashboard for Product, Category & Order Management</li>
+              <li>Product Listing & Details Page</li>
+              <li>Online payment integration with invoice </li>
+            </ul>
+            <div class="project-footer">
+              <a href="https://github.com/mahid36/E-commerce-with-admin-dashboard" target="_blank" rel="noopener" class="btn btn-ghost btn-sm">
+                <svg class="icon-github" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/></svg>
+                View on GitHub
+              </a>
+            </div>
+          </article>
+
+          <article class="project-card more-card">
+            <div class="project-tag">More on GitHub</div>
+            <h3>More projects coming soon</h3>
+            <p>I'm always building and learning. Browse my repositories on GitHub to see what I'm working on next.</p>
+            <div class="project-footer">
+              <a href="https://github.com/mahid36" target="_blank" rel="noopener" class="btn btn-ghost btn-sm">Visit GitHub profile &#8594;</a>
+            </div>
+          </article>
+
+        </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== CONTACT ===== -->
+    <section class="section contact" id="contact">
+      <div class="container">
+     
+        <div class="contact-grid">
+          <div class="contact-left reveal">
+            <h2 class="section-heading">Let's work<br /><em>together.</em></h2>
+            <p>I'm actively looking for internship and entry-level opportunities. If you have an exciting project or an opening that fits, let's chat.</p>
+            <div class="contact-info">
+              <a href="mailto:jihad.al.mahid@gmail.com" class="contact-item">
+                <span class="contact-icon">✉</span>
+                <span>jihad.al.mahid@gmail.com</span>
+              </a>
+              <a href="tel:+8801307968856" class="contact-item">
+                <span class="contact-icon">✆</span>
+                <span>+880 13079-68856</span>
+              </a>
+              <span class="contact-item">
+                <span class="contact-icon">📍</span>
+                <span>Dhaka, Bangladesh</span>
+              </span>
+            </div>
+          </div>
+          <div class="contact-right reveal delay-2">
+            <form class="contact-form" id="contactForm" novalidate>
+              <div class="form-group">
+                <label for="name">Your Name</label>
+                <input type="text" id="name" name="name" placeholder="Your Name" required />
+              </div>
+              <div class="form-group">
+                <label for="email">Email Address</label>
+                <input type="email" id="email" name="email" placeholder="hello@example.com" required />
+              </div>
+              <div class="form-group">
+                <label for="message">Message</label>
+                <textarea id="message" name="message" rows="5" placeholder="Tell me about your project or opportunity..." required></textarea>
+              </div>
+              <button type="submit" class="btn btn-primary btn-full" id="submitBtn">
+                <span class="btn-text">Send Message</span>
+                <span class="btn-sent" hidden>Message Sent ✓</span>
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-left">
+        <span class="nav-logo">Jihad Al Mahid<span class="accent">.</span></span>
+        <p>Laravel Backend Developer · Dhaka, Bangladesh</p>
+      </div>
+      <div class="footer-links">
+        <a href="https://github.com/mahid36" target="_blank" rel="noopener" class="social-link" aria-label="GitHub">
+          <svg viewBox="0 0 24 24" fill="currentColor" width="22" height="22"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/></svg>
+          GitHub
+        </a>
+        <a href="https://www.linkedin.com/in/al-mahid" target="_blank" rel="noopener" class="social-link" aria-label="LinkedIn">
+          <svg viewBox="0 0 24 24" fill="currentColor" width="22" height="22"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+          LinkedIn
+        </a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 Jihad Al Mahid. Crafted with care.</p>
+    </div>
+  </footer>
+
+  <!-- Scroll to Top -->
+  <button class="scroll-top" id="scrollTop" aria-label="Scroll to top">↑</button>
+
+  <script src="vendor/three.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
